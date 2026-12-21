@@ -16,3 +16,9 @@ I build web applications with React and TypeScript and study cybersecurity in Pu
 ## Security projects
 
 For a cybersecurity project, explore [SIH26145](https://github.com/archduke1337/SIH26145), a local demo that replays synthetic network flows and displays alerts in a React dashboard.
+
+## Selected credentials
+
+- **Cisco** · Ethical Hacker · Oct 2026
+- **Red Team Leaders** · Certified LLM Security Expert (CLLMSE) · Jul 2026
+- **Oracle** · Agentic AI Certified Foundations Associate · Jul 2026
